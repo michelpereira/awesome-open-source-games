@@ -418,6 +418,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Colobot](https://github.com/colobot/colobot) - Real-time strategy game with programmable bots.
 - [CorsixTH](https://github.com/CorsixTH/CorsixTH) - Clone of Theme Hospital.
 - [Curse of War](https://github.com/a-nikolaev/curseofwar) - Fast-paced action strategy game with ncurses and SDL frontends.
+- [Gallean](https://github.com/GalleanDev/Gallean) - Remake of Disciples II: Rise of the Elves with 4K graphics and support for all original campaigns.
 - [Harris](https://github.com/ec429/harris) - Strategy game based around the actions of RAF Bomber Command in the Second World War.
 - [Hedgewars](https://github.com/hedgewars/hw) - Turn based strategy, artillery, action and comedy game.
 - [KaM Remake](https://github.com/Kromster80/kam_remake) - RTS game remake of “Knights and Merchants”  written in Delphi from scratch.
