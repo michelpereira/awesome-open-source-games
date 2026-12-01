@@ -84,6 +84,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Pip](https://github.com/playpip/pip-web) - Single-player Texas Hold'em against AI opponents with distinct playing styles. Play money only. Runs in the browser, installs as a PWA and works offline. Built with Next.js and TypeScript.
 - [PlayHex](https://github.com/playhex/playhex) - Online Hex board game with real-time and correspondence play, AI opponents, rated games, puzzles and game analysis. Built with TypeScript and Vue.
 - [Wolfcha](https://github.com/oil-oil/wolfcha) - AI-powered Werewolf (Mafia) social deduction game where every player is controlled by top LLMs. Built with Next.js and TypeScript.
+- [Zerod](https://zerod.guilherr.me) - Free online multiplayer UNO card game, remastered from the original UNO.
 
 
 ### Arcade
@@ -150,6 +151,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [XPilot TNG](https://github.com/birgander2/XPilot-TNG) - Modernized SDL3 fork of the classic 90s multiplayer space combat game XPilot, featuring improved graphics, smartbots, and voice chat.
 - [Zedinvaders](https://github.com/salvatorecapolupo/zedinvaders) - Game is based on our original comic ZED, seen inside "zero-episode" called "Game Over".
 - [111 one-button games](https://github.com/abagames/111-one-button-games-in-2021) - One button games are famous for realizing various actions with one button.
+- [Pebo](https://pebo.guilherr.me) - Free online 3D foosball for teams of 1, 2 or 4 players, played in rooms shared by code.
 
 ### Rhythm
 
