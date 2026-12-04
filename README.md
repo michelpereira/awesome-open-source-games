@@ -180,6 +180,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Hexa Battle](https://github.com/itajaja/hb) - Turn based dungeon crawler written with TypeScript, using React and SVG.
 - [Rapid Dominance](https://github.com/wenta/rapid-dominance) - Open source turn-based strategy game. Clone of the Enemy Flag.
 - [Tower Defense](https://github.com/Casmo/tower-defense) - 3D Tower Defense build with Three.js in HTML5.
+- [Granada](https://github.com/amado2k5/islam-museum) - Free, open-source browser strategy game set in Nasrid Granada: steward a valley in the last kingdom of al-Andalus for a year, managing water, harvest and trade to survive the winter. Developed with AI assistance, disclosed openly.
 
 ### Racing
 
