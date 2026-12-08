@@ -93,7 +93,8 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Alien Invasion](https://github.com/cykod/AlienInvasion) - Don't let the aliens reach the bottom, eliminate them using your spaceship.
 - [Arashi](https://github.com/stephank/arashi-js) - Clone of the Arcade game Tempest. Survive as long as possible and score many points as possible.
 - [Asteroids](http://github.com/dmcinnes/HTML5-Asteroids) - Pure JavaScript asteroids. Destroy asteroids ans saucers controlling a triangular ship rotating left and right.
-- [Avabranch](https://github.com/Zolmeister/avabranch) - Get your Ava away from the blocks moving between them.
+- [Avabranch]
+- [Mint Playground](https://github.com/mintdotgg/mint-playground) - Open-source (MIT) collection of 3D browser games and interactive Three.js simulations built with WebGL and CC0 GLB assets.(https://github.com/Zolmeister/avabranch) - Get your Ava away from the blocks moving between them.
 - [Ball And Wall](https://github.com/budnix/ball-and-wall) - Destroy the blocks using the Vaus, that is ejected from the ship.
 - [Breakout](https://github.com/Couchfriends/breakout) - Multiplayer with HTML5. Destroy the blocks using one ball from your ship.
 - [Captain Rogers](https://github.com/EnclaveGames/Captain-Rogers) - HTML5 mobile game created using ImpactJavaScript.
