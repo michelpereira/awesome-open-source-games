@@ -233,6 +233,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [TransCube](https://github.com/jeroenverfallie/ggo13-transcube) - 2d puzzle platformer based on the concept of transforming into different "blocks", with their unique properties, and making you way to the end of the level with the provided transformations.
 - [Untrusted](https://github.com/AlexNisnevich/untrusted) - Meta-JavaScript adventure game by Alex Nisnevich and Greg Shuflin.
 - [Matching Pairs](https://github.com/gamedolphin/matching-pairs) - Made in HTML5 using Phaser as the framework, original assets and generated music.
+- [Word Ladder BFS Solver](https://github.com/soler-yang/word-ladder-bfs-solver) - Browser-playable Word Ladder puzzle game and zero-dependency ENABLE2K shortest-path BFS solver.
 - [Zoko](https://github.com/lulea/game-off-2012) - 3D version of Sokoban.
 - [Zop](https://github.com/Zolmeister/zop) - Connect like colors.
 
