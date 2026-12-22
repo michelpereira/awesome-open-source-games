@@ -607,4 +607,3 @@ A selection of major game studios, publishers, etc. using GitHub:
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
-(https://github.com/freeorion/freeorion) - Turn-based space empire 
