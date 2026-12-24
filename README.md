@@ -409,6 +409,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 ### Simulation
 
 - [Hurry Curry!](https://hurrycurry.org) - Cooperative fast-paced multiplayer cooking game.
+- [Oolite](https://github.com/OoliteProject/oolite) - Open-world space trading and combat simulation game inspired by Elite.
 
 ### Strategy
 
