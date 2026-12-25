@@ -185,6 +185,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 - [HexGL](https://github.com/BKcore/HexGL) - Futuristic HTML5 racing game, challenge your friends on this fast-paced 3D game.
 - [Trigger Rally Online Edition](https://github.com/CodeArtemis/TriggerRally) - Fast arcade rally racing action, play in your browser with WebGL 3D graphics.
+- [Neon Zenith](https://github.com/billpwchan/neon-zenith) - Flying-car time trials through a rainy vertical Hong Kong, from the night market streets to a landing pad 1,418 metres up. Built with three.js and WebGPU.
 
 ### Sandbox
 
