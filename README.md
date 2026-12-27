@@ -79,11 +79,13 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Kriegspiel](https://github.com/binarymax/kriegspiel) - Game of imperfect information, the Kriegspiel chess variant.
 - [Chessmata](https://github.com/metavert-io/chessmata) - Open-source multiplayer chess platform for humans and AI agents, with real-time WebSocket gameplay, Elo-based matchmaking, 3D browser board (Three.js), MCP server, and UCI-compatible CLI. Built with Go and React.
 - [Lichess](https://github.com/lichess-org/lila) - Free chess game using HTML5 & websockets built with Scala, Play 2.8, MongoDB and Elasticsearch.
+- [ligungi](https://github.com/beater-studios/ligungi) - Free online Gungi, the tower-stacking strategy game from HUNTER×HUNTER, with the official 2022 rules: rated, casual and correspondence games, a computer opponent, lessons, puzzles and an analysis board. Built with TypeScript and Preact.
 - [Patzer](https://github.com/SikamikanikoBG/patzer) - Self-hosted Chess.com alternative: game review, play vs Stockfish or a friend, and an AI coach on your own LLM (Ollama/vLLM), in one Docker container.
 - [Parlour](https://github.com/braedonsaunders/parlour) - Deterministic TypeScript card-game engine with a cozy browser table for Blitz and Wild.
 - [Pip](https://github.com/playpip/pip-web) - Single-player Texas Hold'em against AI opponents with distinct playing styles. Play money only. Runs in the browser, installs as a PWA and works offline. Built with Next.js and TypeScript.
 - [PlayHex](https://github.com/playhex/playhex) - Online Hex board game with real-time and correspondence play, AI opponents, rated games, puzzles and game analysis. Built with TypeScript and Vue.
 - [Wolfcha](https://github.com/oil-oil/wolfcha) - AI-powered Werewolf (Mafia) social deduction game where every player is controlled by top LLMs. Built with Next.js and TypeScript.
+- [Zerod](https://zerod.guilherr.me) - Free online multiplayer UNO card game, remastered from the original UNO.
 
 
 ### Arcade
@@ -150,6 +152,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [XPilot TNG](https://github.com/birgander2/XPilot-TNG) - Modernized SDL3 fork of the classic 90s multiplayer space combat game XPilot, featuring improved graphics, smartbots, and voice chat.
 - [Zedinvaders](https://github.com/salvatorecapolupo/zedinvaders) - Game is based on our original comic ZED, seen inside "zero-episode" called "Game Over".
 - [111 one-button games](https://github.com/abagames/111-one-button-games-in-2021) - One button games are famous for realizing various actions with one button.
+- [Pebo](https://pebo.guilherr.me) - Free online 3D foosball for teams of 1, 2 or 4 players, played in rooms shared by code.
 
 ### Rhythm
 
@@ -179,6 +182,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Freeciv-web](https://github.com/freeciv/freeciv-web) - Build cities, collect resources, organize your government, and build an army, with the ultimate goal of creating the best civilization.
 - [Hexa Battle](https://github.com/itajaja/hb) - Turn based dungeon crawler written with TypeScript, using React and SVG.
 - [Rapid Dominance](https://github.com/wenta/rapid-dominance) - Open source turn-based strategy game. Clone of the Enemy Flag.
+- [Stard](https://github.com/armanckeser/stard) - Auto-battler where each repo you've starred on GitHub is a card. Buy cards from a shop, place them on the board and fight other players' teams.
 - [Tower Defense](https://github.com/Casmo/tower-defense) - 3D Tower Defense build with Three.js in HTML5.
 
 ### Racing
@@ -186,6 +190,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [HexGL](https://github.com/BKcore/HexGL) - Futuristic HTML5 racing game, challenge your friends on this fast-paced 3D game.
 - [Trigger Rally Online Edition](https://github.com/CodeArtemis/TriggerRally) - Fast arcade rally racing action, play in your browser with WebGL 3D graphics.
 - [ShramkoGSFPV](https://github.com/AndriiShramko/ShramkoGSFPV) - FPV drone simulator set in 3D Gaussian Splatting scans of real places, with timed laps through gates.
+- [Neon Zenith](https://github.com/billpwchan/neon-zenith) - Flying-car time trials through a rainy vertical Hong Kong, from the night market streets to a landing pad 1,418 metres up. Built with three.js and WebGPU.
 
 ### Sandbox
 
@@ -193,6 +198,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Blk Game](https://github.com/morozd/blk-game) - Fully modifiable multiplayer voxel world in JS that can run efficiently in the browser.
 - [Cube Engine](https://github.com/Nurgak/Cube-engine) - Resembles that of Minecraft, a popular voxel-type 3D game based on boxes.
 - [Cubyz](https://github.com/PixelGuys/Cubyz) - Open voxel simulation game in active development with building, crafting and survival mechanics. Licensed under GPL3.
+- [Robot Rooms](https://github.com/architsch/youngjin) - Multiplayer 3D sandbox of voxel rooms where people in browsers and AI agents build, chat and explore together.
 - [Sandboxels](https://github.com/R74nCom/sandboxels) - Falling-sand experimentation game with over 500 materials to play with.
 - [The Human Box](https://github.com/1homsi/thehumanbox) - Browser civilization sandbox where tribes invent their own languages, cultures and beliefs.
 
@@ -234,6 +240,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [TransCube](https://github.com/jeroenverfallie/ggo13-transcube) - 2d puzzle platformer based on the concept of transforming into different "blocks", with their unique properties, and making you way to the end of the level with the provided transformations.
 - [Untrusted](https://github.com/AlexNisnevich/untrusted) - Meta-JavaScript adventure game by Alex Nisnevich and Greg Shuflin.
 - [Matching Pairs](https://github.com/gamedolphin/matching-pairs) - Made in HTML5 using Phaser as the framework, original assets and generated music.
+- [Word Ladder BFS Solver](https://github.com/soler-yang/word-ladder-bfs-solver) - Browser-playable Word Ladder puzzle game and zero-dependency ENABLE2K shortest-path BFS solver.
 - [Zoko](https://github.com/lulea/game-off-2012) - 3D version of Sokoban.
 - [Zop](https://github.com/Zolmeister/zop) - Connect like colors.
 
@@ -345,6 +352,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [The Legend of Zelda: Mystery of Solarus DX](https://github.com/solarus-games/zsdx) - Sequel to The Legend of Zelda: A Link to the Past released on the SNES.
 - [Valyria Tear](https://github.com/ValyriaTear/ValyriaTear) - Single-player medieval-fantasy 2D J-RPG.
 - [Legend of Elya](https://github.com/Scottcjn/legend-of-elya-n64) - World's first LLM on Nintendo 64. 819K-parameter nano-GPT transformer running live inference on MIPS R4300i at 60 tok/s. Zelda-style dungeon crawler with AI NPCs. Built with libdragon SDK.
+- [Naev](https://naev.org/) - Space trading and combat game set in a large, open universe.
 
 ### Platform
 
@@ -384,6 +392,8 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 - [Stunt Rally](https://github.com/stuntrally/stuntrally) - Rally game with Track Editor, based on VDrift and OGRE.
 - [SuperTuxKart](https://github.com/supertuxkart/stk-code) - Free 3D kart racing game featuring open source mascots.
+- [Spirited Drive](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996), played with the data of your own CD, as shipped or with weather and night racing.
+- [DRIG](https://github.com/PipeKnight/drig-race-driver) - Rust reimplementation of Race Driver: GRID (2008) with circuit racing and drift events. Requires the original PC game files.
 
 ### Programming
 
@@ -410,6 +420,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 ### Simulation
 
 - [Hurry Curry!](https://hurrycurry.org) - Cooperative fast-paced multiplayer cooking game.
+- [OpenBeach](https://github.com/h4570/openbeach) - Open-source C++20/SDL3 engine reimplementation of Beach Life (2002), playable on Windows, Linux, macOS, and in the browser via WebAssembly.
 
 ### Strategy
 
@@ -419,6 +430,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Colobot](https://github.com/colobot/colobot) - Real-time strategy game with programmable bots.
 - [CorsixTH](https://github.com/CorsixTH/CorsixTH) - Clone of Theme Hospital.
 - [Curse of War](https://github.com/a-nikolaev/curseofwar) - Fast-paced action strategy game with ncurses and SDL frontends.
+- [Gallean](https://github.com/GalleanDev/Gallean) - Remake of Disciples II: Rise of the Elves with 4K graphics and support for all original campaigns.
 - [Harris](https://github.com/ec429/harris) - Strategy game based around the actions of RAF Bomber Command in the Second World War.
 - [Hedgewars](https://github.com/hedgewars/hw) - Turn based strategy, artillery, action and comedy game.
 - [KaM Remake](https://github.com/Kromster80/kam_remake) - RTS game remake of “Knights and Merchants”  written in Delphi from scratch.
