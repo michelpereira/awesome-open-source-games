@@ -383,6 +383,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 - [Stunt Rally](https://github.com/stuntrally/stuntrally) - Rally game with Track Editor, based on VDrift and OGRE.
 - [SuperTuxKart](https://github.com/supertuxkart/stk-code) - Free 3D kart racing game featuring open source mascots.
+- [DRIG](https://github.com/PipeKnight/drig-race-driver) - Rust reimplementation of Race Driver: GRID (2008) with circuit racing and drift events. Requires the original PC game files.
 
 ### Programming
 
