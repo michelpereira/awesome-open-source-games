@@ -415,6 +415,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Terasology](https://github.com/MovingBlocks/Terasology) - Voxel world game engine inspired by Minecraft and others with fancy graphic effects and a heavy focus on extensibility.
 - [The Powder Toy](https://github.com/The-Powder-Toy/The-Powder-Toy) - Falling-sand physics sandbox game.
 - [Unturned](https://github.com/SmartlyDressedGames/U3-SDK) - Free open-world zombie survival sandbox game.
+- [ALIS — World Reborn](https://github.com/fallintodusk/alis) - Open-source Unreal Engine 5 project reconstructing real places into playable worlds, starting with survival gameplay.
 
 ### Simulation
 
