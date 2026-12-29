@@ -511,6 +511,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 ## Chat bots
 - [c4bot](https://github.com/kenrick95/c4bot) - Chat bot that plays Connect Four with you, works in web chat, Facebook Messenger, Skype, and Telegram.
+- [Crownicles](https://github.com/Crownicles/Crownicles) - Medieval text RPG played on Discord, where your character travels on their own and you choose how to react to what happens on the road.
 
 ## Just The Source
 
