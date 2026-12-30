@@ -202,6 +202,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Metacube](https://github.com/metacube-games/metacube.games) - Free-to-play multiplayer 3D voxel browser MMO with 16,777,216 shared blocks, multi-phase bosses, and C++/WASM voxel engine. Licensed under MIT.
 - [Robot Rooms](https://github.com/architsch/youngjin) - Multiplayer 3D sandbox of voxel rooms where people in browsers and AI agents build, chat and explore together.
 - [Sandboxels](https://github.com/R74nCom/sandboxels) - Falling-sand experimentation game with over 500 materials to play with.
+- [Shan Hai Bianjing 3D](https://github.com/tbpfs/shan-hai-scroll-3d) - Live WebGL2 Song-Dynasty splash-ink scroll world (380m × 400m) with 7 animated mythic creatures and an interactive X-Ray wireframe mode. Pure native GLSL ES 3.00 and Web Audio API with zero external dependencies.
 - [The Human Box](https://github.com/1homsi/thehumanbox) - Browser civilization sandbox where tribes invent their own languages, cultures and beliefs.
 
 ### Puzzle
