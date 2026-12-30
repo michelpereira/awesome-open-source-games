@@ -287,6 +287,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 ### Arcade
 
+- [Bub n Bros](https://github.com/alexmyczko/bubbros) - Multiplayer clone of the famous Bubble Bobble game.
 - [C-Dogs SDL](https://github.com/cxong/cdogs-sdl) - Overhead shoot-em-up port of the classic DOS game.
 - [Chaos Projectile](https://github.com/WinterLicht/Chaos-Projectile) - 2D run'n'gun action game with RPG elements.
 - [Clonepoint](https://github.com/rohit-n/Clonepoint) - Libre clone of Gunpoint, a game in which you hack and punch your way to victory.
@@ -376,6 +377,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [ReTux](https://github.com/retux-game/retux/) - Platformer game inspired by SuperTux.
 - [Super Bombinhas](https://github.com/victords/super-bombinhas) - Retro platformer game.
 - [SuperTux](https://github.com/SuperTux/supertux) - Classic 2D jump'n'run sidescroller with Tux.
+- [xrick](https://github.com/zpqrtbnk/xrick) - Rick Dangerous 1 + 2.
 
 ### Puzzle/card/board
 
@@ -385,6 +387,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Dominion](https://github.com/paulbatum/Dominion) - C# implementation of Dominion, a board/card game.
 - [EbbeFlut](https://github.com/karussell/ebbeflut) - Really nice board game implemented in a bad way a VERY long time ago.
 - [IRMINGARD](https://github.com/gamebytes/irmingard-backbone) - Patience card game written in Ruby.
+- [Lix](https://github.com/SimonN/LixD) - Lemmings-like game with puzzles, editor, multiplayer.
 - [Minilens](https://github.com/KOBUGE-Games/minilens) - Cute puzzle platformer starring a cleaning robot on post-apocalyptic Earth.
 - [Nudoku](https://github.com/jubalh/nudoku) - Ncurses based CLI sudoku game.
 - [PuzzleDash](https://github.com/wozniakty/PuzzleDash) - Match-3 puzzle game.
@@ -398,6 +401,8 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [SuperTuxKart](https://github.com/supertuxkart/stk-code) - Free 3D kart racing game featuring open source mascots.
 - [Spirited Drive](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996), played with the data of your own CD, as shipped or with weather and night racing.
 - [DRIG](https://github.com/PipeKnight/drig-race-driver) - Rust reimplementation of Race Driver: GRID (2008) with circuit racing and drift events. Requires the original PC game files.
+- [wipEout](https://github.com/phoboslab/wipeout-rewrite) - Re-implementation of the 1995 PSX game wipEout.
+- [Wipeout2097](https://github.com/Yash-Singh1/wipeout-xl-rewrite) - Multiplatform modern rewrite of Wipeout XL / 2097.
 
 ### Programming
 
