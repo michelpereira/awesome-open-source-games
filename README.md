@@ -216,6 +216,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [BlicblockJavaScript](https://github.com/cheshire137/blicblock-js) - JavaScript game based on Blicblock in The Sims 4. Match tetrominoes to clear the board.
 - [Blockrain.js](https://github.com/Aerolab/blockrain.js) - Embed & play the classic game on your site. Simple as that.
 - [Branching Out](https://github.com/thehen/game-off-2012) - Minimalist game about leaving home.
+- [Can You Survive 2027 Without Asking AI?](https://github.com/shijie617/survive-2027-without-ai) - Single-file zero-dependency HTML5 New Year 2027 comedy puzzle game where you survive 12 months of dev & life crises without pressing the glowing ASK AI button. ([Play online](https://duomika.com/play/survive-2027-without-ai))
 - [Clone Man](https://github.com/adhicl/game-off-2012) - Puzzle, memory, retro game with simple graphics.
 - [Couch 2048](https://github.com/mvasilkov/glitch2016) - Physics-based puzzle, loosely related to the original 2048 game.
 - [cube-composer](https://github.com/sharkdp/cube-composer) - Puzzle game inspired by functional programming.
