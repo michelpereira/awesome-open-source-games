@@ -185,6 +185,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Rapid Dominance](https://github.com/wenta/rapid-dominance) - Open source turn-based strategy game. Clone of the Enemy Flag.
 - [Stard](https://github.com/armanckeser/stard) - Auto-battler where each repo you've starred on GitHub is a card. Buy cards from a shop, place them on the board and fight other players' teams.
 - [Tower Defense](https://github.com/Casmo/tower-defense) - 3D Tower Defense build with Three.js in HTML5.
+- [Granada](https://amado2k5.itch.io/granada) - Free, open-source browser strategy game set in Nasrid Granada: steward a valley in the last kingdom of al-Andalus for a year, managing water, harvest and trade to survive the winter. Developed with AI assistance, disclosed openly.
 
 ### Racing
 
