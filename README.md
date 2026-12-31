@@ -246,6 +246,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Word Ladder BFS Solver](https://github.com/soler-yang/word-ladder-bfs-solver) - Browser-playable Word Ladder puzzle game and zero-dependency ENABLE2K shortest-path BFS solver.
 - [Zoko](https://github.com/lulea/game-off-2012) - 3D version of Sokoban.
 - [Zop](https://github.com/Zolmeister/zop) - Connect like colors.
+- [minecraft-trivia-bot-engine](https://github.com/sunrain113/minecraft-trivia-bot-engine) - MIT-licensed zero-dependency reverse-trivia ("rare answer") bot engine and 848-entity Minecraft 1.21+ dataset (independent fan project, not affiliated with minellion.io, HydroMC, Mojang, or Microsoft).
 
 ### Clicker
 
