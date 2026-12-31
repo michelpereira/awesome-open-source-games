@@ -445,6 +445,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Gallean](https://github.com/GalleanDev/Gallean) - Remake of Disciples II: Rise of the Elves with 4K graphics and support for all original campaigns.
 - [Harris](https://github.com/ec429/harris) - Strategy game based around the actions of RAF Bomber Command in the Second World War.
 - [Hedgewars](https://github.com/hedgewars/hw) - Turn based strategy, artillery, action and comedy game.
+- [JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) - Open-source engine for Jagged Alliance 2, a turn-based tactics game.
 - [KaM Remake](https://github.com/Kromster80/kam_remake) - RTS game remake of “Knights and Merchants”  written in Delphi from scratch.
 - [KeeperFX](https://github.com/dkfans/keeperfx) - Open source remake and fan expansion of Dungeon Keeper.
 - [KeeperRL](https://github.com/miki151/keeperrl) - Roguelike dungeon builder inspired by Dwarf Fortress.
