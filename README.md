@@ -127,6 +127,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Mario 5 HTML](https://github.com/robertkleffner/marioHTML5) - Infinite Mario in HTML5 JavaScript using Canvas and Audio elements.
 - [Mega Girl](https://github.com/ddionisio/game-off-2013) - Hyper-deluxed-super-mega software that beats back those malicious apps.
 - [Masonry JavaScript Tetris Clone](https://github.com/gamedolphin/Masonry-JavaScript-Tetris-Clone) - Tetris clone created using HTML5/JavaScript/Phaser.
+- [Mint Playground](https://github.com/mintdotgg/mint-playground) - Open-source (MIT) collection of 3D browser games and interactive Three.js simulations built with WebGL and CC0 GLB assets.
 - [Monster Wants Candy](https://github.com/EnclaveGames/Monster-Wants-Candy-demo) - Simple HTML5 game created with Phaser 2.0.7.
 - [Octocat Jump](https://github.com/ogoshen/game-off-2012) - Navigate your ever-jumping Octocat and collect stars for extra points.
 - [Onslaught Arena](https://github.com/lostdecade/onslaught_arena) - Fight off hordes of classic medieval monsters in this fast paced arcade shooter.
