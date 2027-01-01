@@ -230,6 +230,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Infectors](https://github.com/satanas/infectors) - Sokoban-like puzzle game developed with Phaser.
 - [Lost! Beneath the Surface](https://github.com/gamedolphin/Lost-Beneath-The-Surface) - You're a firefly lost in the dark, beneath the surface and must find a way out of the mazes created by the horrors in the dark.
 - [Monkey Rally](https://github.com/antila/ludum-dare-28) - JavaScript game created for the Ludum Dare #28 jam.
+- [Open Connections](https://github.com/eastling/open-connections) - Zero-dependency 4×4 word-grouping puzzle game with 15 original boards, a headless JS engine, and an embeddable JSON sandbox.
 - [Orbium](https://github.com/bni/orbium) - Modern version of the 90's game Logical.
 - [Parity](https://github.com/abejfehr/parity) - Numbers puzzle game.
 - [Pond](https://github.com/Zolmeister/pond) - Pound is about relaxing and exploring a beautiful world.
