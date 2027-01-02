@@ -133,6 +133,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 - [Pappu Pakia](https://github.com/udacity/pappu-pakia) - Addictive game where you guide little Pappu around obstacles while collecting coins, stars, and berries and avoiding enemies known as Pakias.
 - [Phaser Snake](https://github.com/gamedolphin/JavaScript_snake) - JavaScript version of the snake game, created using the Phaser Engine.
 - [PixelPlatformer](https://github.com/bendangelo/PixelPlatformer) - Simple platformer game that demostrates the power of the Entity game engine.
+- [Play-JS-Games](https://github.com/VM-64/play-js-games) - Fast, private, and zero-ad browser arcade with AI bot challenges, daily seeded races, daily and weekly quests, a extensive shop, and 2-8 player local tournament brackets. Built with HTML, CSS, and Vanilla JavaScript.
 - [PolyBranch](https://github.com/gbatha/PolyBranch) - Minimalist 3D game. Dodging branches may seem easy at first, let's see how long can you hold up as you approach terminal velocity.
 - [Protocol 390](https://github.com/josegallegos07/game-off-2013) - To survive in People's Park, you must supply the prophet with change.
 - [Raging Gardens](https://github.com/kenamick/game-off-2012) - JavaScript/HTML5 web browser game where a a hungry (ninja) rabbit farts too often.
